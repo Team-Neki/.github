@@ -17,8 +17,5 @@
 #### <img width="30" height="30" src="https://github.com/user-attachments/assets/ee60a2a4-b933-447f-9a43-df38676b5fe4" /> 추억을 테마별로 관리
 친구, 연인, 특별한 기념일 등 목적에 맞춰 폴더를 만들고 소중한 순간들을 테마별로 기록하세요.
 
-<img width="1920" height="1080" alt="Frame (1)" src="https://github.com/user-attachments/assets/a38ef13a-bd82-43c4-ad26-f9da919990ad" />
-<img width="1920" height="1080" alt="Frame (2)" src="https://github.com/user-attachments/assets/4bc7e352-0bbe-4485-9ffc-68aee9b0df86" />
-<img width="1920" height="1080" alt="Frame (3)" src="https://github.com/user-attachments/assets/122255c8-bf48-4450-b8c0-0aadbb4b73ca" />
-<img width="1920" height="1080" alt="Frame (4)" src="https://github.com/user-attachments/assets/65a99f67-1273-470f-9bf6-04b987153e57" />
+
 <img width="1920" height="1080" alt="Frame (5)" src="https://github.com/user-attachments/assets/00832df3-f5e8-4a96-827b-50d1fbe58681" />
